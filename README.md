@@ -20,3 +20,18 @@
 ## NOTE
 > Search for k-tools repository and add it to podman
 > This will add kali tools in headless installation.
+
+---
+
+## Locale fix (Inside container)
+
+
+```bash
+apt update
+apt install -y locales
+echo "en_US.UTF-8 UTF-8" >> /etc/locale.gen
+locale-gen
+update-locale LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+```
